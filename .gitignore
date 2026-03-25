@@ -50,7 +50,6 @@ pip-wheel-metadata/
 .python-version
 .idea
 .venv/
-.vscode/
 /*.iml
 pyrightconfig.json
 
@@ -85,3 +84,5 @@ __pycache__
 
 docs/build
 site/
+config.bat
+node_modules
